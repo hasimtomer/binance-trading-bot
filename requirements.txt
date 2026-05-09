@@ -1,0 +1,9 @@
+# requirements.txt
+# Python dependencies for the Binance Futures Testnet Trading Bot
+# Install with: pip install -r requirements.txt
+
+# Binance Connector SDK — USDT-M Futures (UMFutures)
+binance-futures-connector==3.3.1
+
+# Environment variable loader (.env file support)
+python-dotenv==1.0.1
